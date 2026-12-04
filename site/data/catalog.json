@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-04T01:54:54.820652+00:00",
+  "updated_at": "2026-12-04T13:03:42.513249+00:00",
   "problems": [
+    {
+      "id": "10-3390-molecules31234407-c1da13a8",
+      "title": "Recent Advances in the Total Synthesis and Structure–Activity Relationship of Nimbolide, a C-seco Limonoid from Azadirachta indica",
+      "target_molecule": "Nimbolide",
+      "authors": [
+        "Wei Chen",
+        "Gan Li",
+        "Dongsheng Yang"
+      ],
+      "journal": "Molecules",
+      "year": 2026,
+      "doi": "10.3390/molecules31234407",
+      "pdf_url": "https://www.mdpi.com/1420-3049/31/23/4407/pdf",
+      "source_url": "https://doi.org/10.3390/molecules31234407",
+      "num_steps": 12,
+      "difficulty": "advanced",
+      "tags": [
+        "total synthesis",
+        "C-seco limonoid",
+        "natural product synthesis",
+        "structure-activity relationship"
+      ],
+      "problem_file": "problems/10-3390-molecules31234407-c1da13a8.json",
+      "html_file": "problems/10-3390-molecules31234407-c1da13a8.html",
+      "created_at": "2026-12-04T13:01:05.197002+00:00"
+    },
+    {
+      "id": "10-1021-acs-orglett-6c04969-2983037d",
+      "title": "Total Synthesis of (±)-Gnetin C and Congeners by a Biomimetic Diastereoselective Mn(III)-Based Formal [3 + 2] Radical Addition",
+      "target_molecule": "(±)-Gnetin C",
+      "authors": [
+        "Alessandro Santarsiere",
+        "Pierantonio Galgano",
+        "Paolo Lupattelli",
+        "F. Poggio",
+        "Ambra Guarnaccio",
+        "Lucia Chiummiento"
+      ],
+      "journal": "Organic Letters",
+      "year": 2026,
+      "doi": "10.1021/acs.orglett.6c04969",
+      "pdf_url": "https://iris.unibas.it/bitstream/11563/221636/1/2026-acs.orglett.6c04969-%20gnetin%20C.pdf",
+      "source_url": "https://doi.org/10.1021/acs.orglett.6c04969",
+      "num_steps": 9,
+      "difficulty": "advanced",
+      "tags": [
+        "total synthesis",
+        "biomimetic synthesis",
+        "radical cycloaddition",
+        "Mn(III)-based",
+        "stilbene dimer"
+      ],
+      "problem_file": "problems/10-1021-acs-orglett-6c04969-2983037d.json",
+      "html_file": "problems/10-1021-acs-orglett-6c04969-2983037d.html",
+      "created_at": "2026-12-04T13:02:14.633217+00:00"
+    },
     {
       "id": "10-5281-zenodo-24203460-8d1f012a",
       "title": "Enantioselective Total Synthesis of (+)-Galbulin",
@@ -261,5 +317,5 @@
     "date_from": "2026-11-04",
     "date_to": "2026-12-04"
   },
-  "last_added": 0
+  "last_added": 2
 }
