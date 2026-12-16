@@ -1,6 +1,40 @@
 {
-  "updated_at": "2026-12-16T00:55:01.368547+00:00",
+  "updated_at": "2026-12-16T12:37:21.876033+00:00",
   "problems": [
+    {
+      "id": "10-1038-s41467-026-79204-2-575ff024",
+      "title": "Enantioselective total synthesis of the latest proposed structure of amphidinolide N",
+      "target_molecule": "amphidinolide N",
+      "authors": [
+        "Satrajit Indu",
+        "Hugo A. Salazar",
+        "S. Kundu",
+        "Yiwen Jin",
+        "Genki Kawauchi",
+        "Eunsang Kwon",
+        "Shin‐ichiro Kurimoto",
+        "Takaaki Kubota",
+        "Masayuki Satake",
+        "Shigeki Matsunaga",
+        "Yujiro Hayashi"
+      ],
+      "journal": "Nature Communications",
+      "year": 2026,
+      "doi": "10.1038/s41467-026-79204-2",
+      "pdf_url": "https://www.nature.com/articles/s41467-026-79204-2_reference.pdf",
+      "source_url": "https://doi.org/10.1038/s41467-026-79204-2",
+      "num_steps": 8,
+      "difficulty": "advanced",
+      "tags": [
+        "total synthesis",
+        "macrolide",
+        "natural product synthesis",
+        "stereoselective synthesis"
+      ],
+      "problem_file": "problems/10-1038-s41467-026-79204-2-575ff024.json",
+      "html_file": "problems/10-1038-s41467-026-79204-2-575ff024.html",
+      "created_at": "2026-12-16T12:36:32.438155+00:00"
+    },
     {
       "id": "10-3390-molecules31234407-c1da13a8",
       "title": "Recent Advances in the Total Synthesis and Structure–Activity Relationship of Nimbolide, a C-seco Limonoid from Azadirachta indica",
@@ -317,5 +351,5 @@
     "date_from": "2026-11-16",
     "date_to": "2026-12-16"
   },
-  "last_added": 0
+  "last_added": 1
 }
