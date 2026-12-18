@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-18T00:30:33.020968+00:00",
+  "updated_at": "2026-12-18T12:33:26.031493+00:00",
   "problems": [
+    {
+      "id": "10-20381-ruor-32460-e20c46a5",
+      "title": "Photoredox-Catalyzed Activation of C(sp3)–H Acids and Total Synthesis of (±)-Hyperolactone C",
+      "target_molecule": "(±)-Hyperolactone C",
+      "authors": [
+        "Tegan O'Brien"
+      ],
+      "journal": "uO Research (University of Ottawa)",
+      "year": 2026,
+      "doi": "10.20381/ruor-32460",
+      "pdf_url": "https://ruor.uottawa.ca/bitstreams/4c70b361-5692-4f0f-8e50-cc3e3e4c6d8e/download",
+      "source_url": "http://hdl.handle.net/10393/52352",
+      "num_steps": 6,
+      "difficulty": "advanced",
+      "tags": [
+        "total synthesis",
+        "photoredox catalysis",
+        "dearomative spirocyclization",
+        "natural product synthesis"
+      ],
+      "problem_file": "problems/10-20381-ruor-32460-e20c46a5.json",
+      "html_file": "problems/10-20381-ruor-32460-e20c46a5.html",
+      "created_at": "2026-12-18T12:32:58.038376+00:00"
+    },
+    {
+      "id": "10-1016-j-carres-2026-110189-709bd6ff",
+      "title": "Total synthesis and preliminary biological evaluation of the natural glycolipids cupacinoside and dalberoside",
+      "target_molecule": "Cupacinoside and Dalberoside",
+      "authors": [
+        "Christopher Adamson",
+        "Lanxin Li",
+        "Evan Wei Long Ng",
+        "Han-Yi Huang",
+        "Alexandre Persat",
+        "Yuan Qiao"
+      ],
+      "journal": "Carbohydrate Research",
+      "year": 2026,
+      "doi": "10.1016/j.carres.2026.110189",
+      "pdf_url": "https://infoscience.epfl.ch/bitstreams/85ba4db2-d550-4ad7-a407-984e1c45c339/download",
+      "source_url": "https://doi.org/10.1016/j.carres.2026.110189",
+      "num_steps": 2,
+      "difficulty": "advanced",
+      "tags": [
+        "total synthesis",
+        "glycolipids",
+        "cupacinoside",
+        "dalberoside",
+        "carbohydrate chemistry"
+      ],
+      "problem_file": "problems/10-1016-j-carres-2026-110189-709bd6ff.json",
+      "html_file": "problems/10-1016-j-carres-2026-110189-709bd6ff.html",
+      "created_at": "2026-12-18T12:33:18.409481+00:00"
+    },
     {
       "id": "10-1038-s41467-026-79204-2-575ff024",
       "title": "Enantioselective total synthesis of the latest proposed structure of amphidinolide N",
@@ -351,5 +405,5 @@
     "date_from": "2026-11-18",
     "date_to": "2026-12-18"
   },
-  "last_added": 0
+  "last_added": 2
 }
